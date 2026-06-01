@@ -1,0 +1,82 @@
+{
+  "references": [
+    {
+      "title": "Task 2 public band descriptor summary",
+      "source": "https://ielts.org/-/media/pdfs/writing-band-descriptors-task-2.ashx",
+      "text": "Task 2 is assessed using Task Response, Coherence and Cohesion, Lexical Resource, and Grammatical Range and Accuracy. High-band responses address all parts of the question, develop a clear position, support ideas, organize paragraphs logically, use vocabulary precisely, and show flexible grammar with few errors."
+    },
+    {
+      "title": "Task 1 public band descriptor summary",
+      "source": "https://ielts.ru/files/WritingT1.pdf",
+      "text": "Task 1 responses are assessed using Task Achievement, Coherence and Cohesion, Lexical Resource, and Grammatical Range and Accuracy. Strong answers select key features, provide a clear overview or purpose, organize details logically, and use accurate data language or suitable letter tone."
+    },
+    {
+      "title": "Common examiner concern: unsupported claims",
+      "source": "Seeded teaching template",
+      "text": "When a writer gives broad claims without examples, the Task Response score is limited. Feedback should ask for specific evidence, clearer reasoning, and a direct link back to the prompt."
+    },
+    {
+      "title": "Common examiner concern: mechanical cohesion",
+      "source": "Seeded teaching template",
+      "text": "Overusing linking words such as moreover, furthermore, and in conclusion can make cohesion feel mechanical. Better cohesion comes from logical paragraphing, referencing, substitution, and clear topic progression."
+    },
+    {
+      "title": "Common grammar pattern: agreement",
+      "source": "Seeded grammar template",
+      "text": "Subject-verb agreement errors often occur with collective nouns and plural subjects. For example, 'the government have' is usually 'the government has' in formal IELTS writing."
+    }
+  ],
+  "sample_essays": [
+    {
+      "task_type": "Task 2",
+      "prompt": "Some people believe that governments should spend more money on public transport than roads. To what extent do you agree or disagree?",
+      "essay": "Investment in public transport can reduce congestion and make cities more inclusive. However, roads remain necessary for emergency services, rural areas, and freight. A balanced policy should prioritize high-capacity transport in dense cities while maintaining roads where alternatives are limited.",
+      "band": 8,
+      "tr": 8,
+      "cc": 8,
+      "lr": 8,
+      "gra": 8,
+      "source": "Public IELTS-style teaching sample"
+    },
+    {
+      "task_type": "Task 2",
+      "prompt": "Some people think children should start school as early as possible, while others believe they should start later. Discuss both views and give your opinion.",
+      "essay": "There are advantages to early schooling because children learn routines and social skills. On the other hand, a later start can protect play time and emotional development. In my view, the best age depends on school quality and the child's readiness, not only on age.",
+      "band": 7,
+      "tr": 7,
+      "cc": 7,
+      "lr": 7,
+      "gra": 7,
+      "source": "Public IELTS-style teaching sample"
+    },
+    {
+      "task_type": "Task 2",
+      "prompt": "Many people say that online learning is better than classroom learning. Do the advantages outweigh the disadvantages?",
+      "essay": "Online learning is very popular and many students like it. It is cheaper and people can study in their home. But sometimes students do not concentrate and teachers cannot check them. I think it has more advantages, but schools should still use teachers.",
+      "band": 6,
+      "tr": 6,
+      "cc": 6,
+      "lr": 6,
+      "gra": 6,
+      "source": "Public IELTS-style teaching sample"
+    }
+  ],
+  "feedback_templates": [
+    {
+      "mistake_type": "overgeneralization",
+      "feedback": "The claim is broad. Add a concrete example or qualification so the argument feels examined rather than asserted."
+    },
+    {
+      "mistake_type": "unclear position",
+      "feedback": "The position should be visible in the introduction and maintained through each body paragraph."
+    },
+    {
+      "mistake_type": "limited lexical range",
+      "feedback": "Replace repeated high-frequency words with topic-specific vocabulary, but keep word choice natural."
+    },
+    {
+      "mistake_type": "sentence control",
+      "feedback": "Use fewer overloaded sentences. Combine clauses only when the grammar relationship is clear."
+    }
+  ]
+}
